@@ -1,3 +1,4 @@
+
 /* PANCOS Creative Services Page */
 
 :root {
@@ -225,12 +226,213 @@ html {
   margin-bottom: 15px;
 }
 
+/* PANCOS Creative Portfolio */
+
+.pancos-portfolio {
+  padding: 90px 8%;
+  background: #ffffff;
+}
+
+.pancos-portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pancos-work-card {
+  overflow: hidden;
+  background: #f5f6f8;
+  border: 1px solid #e8eaf0;
+  border-radius: 11px;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.pancos-work-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 32px rgba(7, 21, 47, .1);
+}
+
+.pancos-artwork {
+  position: relative;
+  min-height: 290px;
+  overflow: hidden;
+  padding: 25px;
+}
+
+.artwork-brand {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #f8f4e9;
+  background: linear-gradient(140deg, #102443, #274b61);
+}
+
+.brand-art-top {
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 3px;
+}
+
+.brand-art-top strong {
+  color: #e2bd72;
+  font-size: 19px;
+}
+
+.brand-art-mark {
+  align-self: center;
+  font-family: Georgia, serif;
+  font-size: 112px;
+  line-height: 1;
+  color: #ffffff;
+}
+
+.brand-art-mark span {
+  color: #e2bd72;
+}
+
+.brand-art-bottom,
+.social-art-footer,
+.motion-art-footer {
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.artwork-social {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #14213d;
+  background: #f0c96e;
+}
+
+.social-art-small {
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.social-art-title {
+  position: relative;
+  z-index: 1;
+  margin-top: 22px;
+  font-size: clamp(34px, 5vw, 52px);
+  font-weight: 800;
+  line-height: .95;
+}
+
+.social-art-title em {
+  color: #ffffff;
+  font-family: Georgia, serif;
+}
+
+.social-art-shape {
+  position: absolute;
+  width: 175px;
+  height: 175px;
+  right: -38px;
+  bottom: 12px;
+  border: 22px solid rgba(255,255,255,.5);
+  border-radius: 50%;
+}
+
+.social-art-footer {
+  position: absolute;
+  left: 25px;
+  bottom: 22px;
+}
+
+.artwork-motion {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #ffffff;
+  background: radial-gradient(circle at 80% 20%, #315b72, transparent 42%), #07152f;
+}
+
+.motion-play {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 22px;
+  color: #07152f;
+  background: #d6ad55;
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+.motion-title {
+  font-size: 29px;
+  line-height: 1.05;
+  letter-spacing: 1px;
+}
+
+.motion-title strong {
+  color: #d6ad55;
+}
+
+.motion-timeline {
+  display: flex;
+  gap: 5px;
+  margin-top: 28px;
+}
+
+.motion-timeline i {
+  display: block;
+  width: 27px;
+  height: 4px;
+  background: #d6ad55;
+  border-radius: 4px;
+}
+
+.motion-timeline i:nth-child(even) {
+  opacity: .4;
+}
+
+.motion-art-footer {
+  position: absolute;
+  right: 25px;
+  bottom: 22px;
+}
+
+.pancos-work-info {
+  padding: 24px;
+}
+
+.pancos-work-info > span {
+  color: #a17b31;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.pancos-work-info h3 {
+  margin: 12px 0 8px;
+  color: #07152f;
+  font-size: 20px;
+}
+
+.pancos-work-info p {
+  margin: 0;
+  color: #526078;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Responsive layout */
+
 @media (max-width: 850px) {
   .pancos-services {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .pancos-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pancos-portfolio-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -268,5 +470,17 @@ html {
 
   .pancos-service-card {
     padding: 25px;
+  }
+
+  .pancos-portfolio {
+    padding: 65px 7%;
+  }
+
+  .pancos-portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pancos-artwork {
+    min-height: 270px;
   }
 }
