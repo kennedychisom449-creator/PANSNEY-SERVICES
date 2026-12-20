@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 150" role="img" aria-label="PANSNEY SERVICES">
+  <rect width="142" height="142" x="4" y="4" rx="10" fill="#08172D"/>
+  <path d="M39 111V39h38c23 0 35 11 35 30s-13 30-35 30H61" fill="none" stroke="#D5B66F" stroke-width="10" stroke-linecap="square"/>
+  <path d="M61 99V62h16c9 0 15 3 15 9s-6 10-15 10H61" fill="none" stroke="#F7F4EB" stroke-width="6"/>
+  <path d="M102 39 124 17M109 39h15V24" fill="none" stroke="#D5B66F" stroke-width="3"/>
+  <text x="175" y="78" fill="#08172D" font-family="Arial,sans-serif" font-size="48" font-weight="800" letter-spacing="3">PANSNEY</text>
+  <text x="179" y="116" fill="#A9843E" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="12">SERVICES</text>
+</svg>
