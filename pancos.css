@@ -174,59 +174,111 @@ html {
   line-height: 1.8;
 }
 
-.pancos-process {
+/* PANCOS Pricing & Packages */
+
+.pancos-pricing {
   padding: 90px 8%;
   background: var(--pancos-light);
 }
 
-.pancos-steps {
+.pancos-pricing-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 25px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
   max-width: 1200px;
-  margin: auto;
+  margin: 0 auto;
 }
 
-.pancos-steps > div {
-  padding: 25px;
+.pancos-price-card {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
   background: var(--pancos-white);
-  border-radius: 8px;
+  border: 1px solid #e5e8ee;
+  border-radius: 11px;
+  box-shadow: 0 8px 24px rgba(7, 21, 47, .04);
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
 }
 
-.pancos-contact {
-  padding: 90px 8%;
-  text-align: center;
+.pancos-price-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--pancos-gold);
+  box-shadow: 0 14px 30px rgba(7, 21, 47, .09);
+}
+
+.pancos-price-featured {
+  border: 2px solid var(--pancos-gold);
+}
+
+.pancos-price-category {
+  color: #a17b31;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.pancos-price-card h3 {
+  margin: 16px 0 8px;
+  color: var(--pancos-navy);
+  font-size: 21px;
+}
+
+.pancos-price {
+  margin: 8px 0 14px;
+  color: var(--pancos-navy);
+  font-size: 29px;
+  font-weight: 800;
+}
+
+.pancos-price small {
+  display: block;
+  margin-top: 3px;
+  color: var(--pancos-text);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.pancos-price-card > p:not(.pancos-price) {
+  flex: 1;
+  color: var(--pancos-text);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.pancos-custom-price {
+  font-size: 25px;
+}
+
+.pancos-price-button {
+  display: block;
+  margin-top: 18px;
+  padding: 13px 16px;
+  border: 1px solid var(--pancos-gold);
+  border-radius: 5px;
   background: var(--pancos-navy);
   color: var(--pancos-white);
-}
-
-.pancos-contact h2 {
-  color: var(--pancos-white);
-}
-
-.pancos-contact > p:not(.pancos-label) {
-  color: #d2d9e5;
-  line-height: 1.8;
-  max-width: 600px;
-  margin: 15px auto;
-}
-
-.pancos-footer {
-  padding: 35px 8%;
   text-align: center;
-  background: #040d1d;
-  color: #c5ccda;
+  text-decoration: none;
   font-size: 13px;
+  font-weight: 700;
+  transition: .25s ease;
 }
 
-.pancos-footer img {
-  width: 170px;
-  max-height: 55px;
-  object-fit: contain;
-  margin-bottom: 15px;
+.pancos-price-button:hover {
+  background: var(--pancos-gold);
+  color: var(--pancos-navy);
 }
 
-/* PANCOS Creative Portfolio */
+.pancos-pricing-note {
+  max-width: 800px;
+  margin: 28px auto 0;
+  color: var(--pancos-text);
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* PANCOS Portfolio */
 
 .pancos-portfolio {
   padding: 90px 8%;
@@ -421,6 +473,64 @@ html {
   line-height: 1.7;
 }
 
+/* PANCOS Process */
+
+.pancos-process {
+  padding: 90px 8%;
+  background: var(--pancos-light);
+}
+
+.pancos-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.pancos-steps > div {
+  padding: 25px;
+  background: var(--pancos-white);
+  border-radius: 8px;
+}
+
+/* PANCOS Contact */
+
+.pancos-contact {
+  padding: 90px 8%;
+  text-align: center;
+  background: var(--pancos-navy);
+  color: var(--pancos-white);
+}
+
+.pancos-contact h2 {
+  color: var(--pancos-white);
+}
+
+.pancos-contact > p:not(.pancos-label) {
+  color: #d2d9e5;
+  line-height: 1.8;
+  max-width: 600px;
+  margin: 15px auto;
+}
+
+/* Footer */
+
+.pancos-footer {
+  padding: 35px 8%;
+  text-align: center;
+  background: #040d1d;
+  color: #c5ccda;
+  font-size: 13px;
+}
+
+.pancos-footer img {
+  width: 170px;
+  max-height: 55px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
 /* Floating PANCOS WhatsApp Contact Button */
 
 .pancos-whatsapp {
@@ -461,18 +571,16 @@ html {
   line-height: 1;
 }
 
-/* Responsive layout */
+/* Responsive Layout */
 
 @media (max-width: 850px) {
-  .pancos-services {
+  .pancos-services,
+  .pancos-pricing-grid,
+  .pancos-portfolio-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .pancos-steps {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .pancos-portfolio-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -499,25 +607,22 @@ html {
 
   .pancos-section,
   .pancos-process,
-  .pancos-contact {
-    padding: 65px 7%;
-  }
-
-  .pancos-services,
-  .pancos-steps {
-    grid-template-columns: 1fr;
-  }
-
-  .pancos-service-card {
-    padding: 25px;
-  }
-
+  .pancos-contact,
+  .pancos-pricing,
   .pancos-portfolio {
     padding: 65px 7%;
   }
 
+  .pancos-services,
+  .pancos-steps,
+  .pancos-pricing-grid,
   .pancos-portfolio-grid {
     grid-template-columns: 1fr;
+  }
+
+  .pancos-service-card,
+  .pancos-price-card {
+    padding: 25px;
   }
 
   .pancos-artwork {
