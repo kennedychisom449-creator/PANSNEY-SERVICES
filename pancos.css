@@ -1,0 +1,272 @@
+/* PANCOS Creative Services Page */
+
+:root {
+  --pancos-navy: #07152f;
+  --pancos-gold: #d6ad55;
+  --pancos-white: #ffffff;
+  --pancos-light: #f5f6f8;
+  --pancos-text: #526078;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.pancos-header {
+  background: var(--pancos-navy);
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.pancos-logo img {
+  width: 175px;
+  max-height: 55px;
+  object-fit: contain;
+}
+
+.pancos-header nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.pancos-header nav a {
+  color: var(--pancos-white);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.pancos-header nav a:hover {
+  color: var(--pancos-gold);
+}
+
+.pancos-hero {
+  min-height: 540px;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(circle at 80% 30%, rgba(214,173,85,.16), transparent 35%),
+    var(--pancos-navy);
+  color: var(--pancos-white);
+}
+
+.pancos-hero-content {
+  max-width: 760px;
+}
+
+.pancos-label {
+  color: var(--pancos-gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.pancos-hero h1 {
+  font-size: clamp(65px, 12vw, 110px);
+  line-height: 1;
+  margin: 0;
+  letter-spacing: 5px;
+}
+
+.pancos-hero h1 span {
+  color: var(--pancos-gold);
+}
+
+.pancos-hero h2 {
+  font-size: clamp(25px, 4vw, 38px);
+  margin: 20px 0;
+}
+
+.pancos-hero-content > p:not(.pancos-label) {
+  max-width: 620px;
+  color: #d2d9e5;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.pancos-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 27px;
+  background: var(--pancos-gold);
+  color: var(--pancos-navy);
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 5px;
+  transition: .3s ease;
+}
+
+.pancos-button:hover {
+  background: var(--pancos-white);
+  transform: translateY(-3px);
+}
+
+.pancos-section {
+  padding: 90px 8%;
+  background: var(--pancos-white);
+}
+
+.pancos-heading {
+  max-width: 700px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.pancos-heading h2,
+.pancos-contact h2 {
+  color: var(--pancos-navy);
+  font-size: clamp(30px, 5vw, 43px);
+  margin: 12px 0;
+}
+
+.pancos-heading > p:not(.pancos-label) {
+  color: var(--pancos-text);
+  line-height: 1.8;
+}
+
+.pancos-services {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.pancos-service-card {
+  padding: 32px;
+  background: var(--pancos-light);
+  border: 1px solid #e8eaf0;
+  border-radius: 10px;
+  transition: .3s ease;
+}
+
+.pancos-service-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--pancos-gold);
+  box-shadow: 0 12px 30px rgba(7, 21, 47, .08);
+}
+
+.pancos-service-card span,
+.pancos-steps span {
+  color: var(--pancos-gold);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.pancos-service-card h3,
+.pancos-steps h3 {
+  color: var(--pancos-navy);
+  margin: 18px 0 12px;
+  font-size: 20px;
+}
+
+.pancos-service-card p,
+.pancos-steps p {
+  color: var(--pancos-text);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.pancos-process {
+  padding: 90px 8%;
+  background: var(--pancos-light);
+}
+
+.pancos-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.pancos-steps > div {
+  padding: 25px;
+  background: var(--pancos-white);
+  border-radius: 8px;
+}
+
+.pancos-contact {
+  padding: 90px 8%;
+  text-align: center;
+  background: var(--pancos-navy);
+  color: var(--pancos-white);
+}
+
+.pancos-contact h2 {
+  color: var(--pancos-white);
+}
+
+.pancos-contact > p:not(.pancos-label) {
+  color: #d2d9e5;
+  line-height: 1.8;
+  max-width: 600px;
+  margin: 15px auto;
+}
+
+.pancos-footer {
+  padding: 35px 8%;
+  text-align: center;
+  background: #040d1d;
+  color: #c5ccda;
+  font-size: 13px;
+}
+
+.pancos-footer img {
+  width: 170px;
+  max-height: 55px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 850px) {
+  .pancos-services {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pancos-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .pancos-header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .pancos-header nav {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .pancos-header nav a {
+    font-size: 12px;
+  }
+
+  .pancos-hero {
+    min-height: 450px;
+    padding: 75px 7%;
+  }
+
+  .pancos-section,
+  .pancos-process,
+  .pancos-contact {
+    padding: 65px 7%;
+  }
+
+  .pancos-services,
+  .pancos-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .pancos-service-card {
+    padding: 25px;
+  }
+}
