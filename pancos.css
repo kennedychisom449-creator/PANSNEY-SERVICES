@@ -636,3 +636,80 @@ html {
     font-size: 13px;
   }
 }
+
+/* PANCOS Frequently Asked Questions */
+
+.pancos-faq {
+  padding: 90px 8%;
+  background: #ffffff;
+}
+
+.pancos-faq-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.pancos-faq-item {
+  margin-bottom: 14px;
+  padding: 0 24px;
+  background: var(--pancos-light);
+  border: 1px solid #e5e8ee;
+  border-radius: 8px;
+  transition: border-color .25s ease, box-shadow .25s ease;
+}
+
+.pancos-faq-item[open] {
+  border-color: var(--pancos-gold);
+  box-shadow: 0 8px 22px rgba(7, 21, 47, .06);
+}
+
+.pancos-faq-item summary {
+  position: relative;
+  padding: 21px 35px 21px 0;
+  color: var(--pancos-navy);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.pancos-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.pancos-faq-item summary::after {
+  content: "+";
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  color: var(--pancos-gold);
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.pancos-faq-item[open] summary::after {
+  content: "−";
+}
+
+.pancos-faq-item > p {
+  margin: 0;
+  padding: 0 0 22px;
+  color: var(--pancos-text);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .pancos-faq {
+    padding: 65px 7%;
+  }
+
+  .pancos-faq-item {
+    padding: 0 18px;
+  }
+
+  .pancos-faq-item summary {
+    font-size: 14px;
+  }
+}
